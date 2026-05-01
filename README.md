@@ -1,2 +1,6 @@
-# analisis_de_los_delitos_ocurridos_en_CABA_entre_2016_y_2021
-Proyecto final del curso de Data Analytics, plataforma coursera, dictado por Alejandro Laparra
+# Proyecto Final: Análisis de los delitos ocurridos en CABA entre 2016 y 2021
+Plataforma: Coursera
+Curso: Data Analytics
+Año: 2022
+Profesor: Alejandro Laparra
+Alumnos: Lucas Fernández - Lucas Saldaño
